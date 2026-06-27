@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Compare Scan Reports</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">
+        <span class="logo">⚔️</span>
+        <div>
+          <h1>Compare Reports</h1>
+          <p>Select two scans to compare risk, headers, and SSL improvements.</p>
+        </div>
+      </div>
+      <nav>
+        <a href="/">Dashboard</a>
+        <a href="/history">History</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="hero-card">
+        <form id="compare-form" class="scan-form compare-form">
+          <label for="scan-a">Select Scan A</label>
+          <select id="scan-a"></select>
+          <label for="scan-b">Select Scan B</label>
+          <select id="scan-b"></select>
+          <button type="submit">Compare Reports</button>
+        </form>
+      </section>
+
+      <section id="compare-results" class="grid-layout"></section>
+    </main>
+
+    <div id="toast-container"></div>
+    <script src="/js/compare.js"></script>
+  </body>
+</html>

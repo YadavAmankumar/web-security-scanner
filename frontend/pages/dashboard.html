@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Security Analytics Dashboard</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">
+        <div>
+          <h1>Analytics Dashboard</h1>
+          <p>Visualize scan performance, trends, and security posture.</p>
+        </div>
+      </div>
+      <nav>
+        <a href="/">Dashboard</a>
+        <a href="/history">History</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="hero-card">
+        <div>
+          <h2>Security Intelligence Overview</h2>
+          <p>Monitor total scans, average scores, risk categories, and top domains at a glance.</p>
+        </div>
+      </section>
+
+      <section class="grid-layout analytics-grid">
+        <article class="card metric-card">
+          <h3>Total Scans</h3>
+          <p id="total-scans">0</p>
+        </article>
+        <article class="card metric-card">
+          <h3>Average Security Score</h3>
+          <p id="average-score">0</p>
+        </article>
+        <article class="card metric-card">
+          <h3>High Risk</h3>
+          <p id="high-risk-count">0</p>
+        </article>
+        <article class="card metric-card">
+          <h3>Medium Risk</h3>
+          <p id="medium-risk-count">0</p>
+        </article>
+        <article class="card metric-card">
+          <h3>Low Risk</h3>
+          <p id="low-risk-count">0</p>
+        </article>
+      </section>
+
+      <section class="grid-layout chart-grid">
+        <article class="card">
+          <h3>Risk Distribution</h3>
+          <canvas id="risk-pie"></canvas>
+        </article>
+        <article class="card">
+          <h3>Security Score Trend</h3>
+          <canvas id="score-trend"></canvas>
+        </article>
+        <article class="card">
+          <h3>Top Domains</h3>
+          <canvas id="top-domains"></canvas>
+        </article>
+        <article class="card">
+          <h3>Monthly Scan Count</h3>
+          <canvas id="monthly-chart"></canvas>
+        </article>
+      </section>
+    </main>
+
+    <div id="toast-container"></div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="/js/dashboard.js"></script>
+  </body>
+</html>

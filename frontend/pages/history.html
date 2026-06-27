@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scan History</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <button class="back-button" id="back-btn" title="Go back" aria-label="Go back">
+        <span>← Back</span>
+      </button>
+      <div class="brand">
+        <span class="logo">📜</span>
+        <div>
+          <h1>Scan History</h1>
+          <p>Review saved scan reports with full risk analysis and certificate information.</p>
+        </div>
+      </div>
+      <nav>
+        <a href="/">Dashboard</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="hero-card history-hero">
+        <div>
+          <h2>Saved security scans.</h2>
+          <p>Browse results, load details, and delete outdated reports safely.</p>
+        </div>
+      </section>
+      <section class="results-panel">
+        <div id="history-list" class="grid-layout"></div>
+      </section>
+    </main>
+
+    <div id="toast-container"></div>
+    <script src="/js/history.js"></script>
+    <script src="/js/backButton.js"></script>
+  </body>
+</html>

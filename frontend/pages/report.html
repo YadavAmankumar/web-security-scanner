@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scan Report</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <button class="back-button" id="back-btn" title="Go back" aria-label="Go back">
+        <span>← Back</span>
+      </button>
+      <div class="brand">
+        <div>
+          <h1>Scan Report</h1>
+          <p>Detailed risk assessment and header coverage for the selected scan.</p>
+        </div>
+      </div>
+      <nav>
+        <a href="/history">Back to history</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="results-panel">
+        <div class="button-row report-actions">
+          <button id="download-pdf" type="button">Download PDF Report</button>
+          <a href="/history">Back to history</a>
+        </div>
+        <div id="report-detail" class="grid-layout"></div>
+      </section>
+    </main>
+
+    <div id="toast-container"></div>
+    <script src="/js/report.js"></script>
+    <script src="/js/backButton.js"></script>
+  </body>
+</html>

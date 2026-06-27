@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Security Scanner</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">
+        <span class="logo">🔒</span>
+        <div>
+          <h1>Web Security Scanner</h1>
+          <p>Risk analytics, header checks, SSL analysis, and history tracking.</p>
+        </div>
+      </div>
+      <nav>
+        <a href="/history">History</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="hero-card">
+        <div>
+          <h2>Scan any website for security posture in seconds.</h2>
+          <p>Validate URLs, inspect headers, analyze SSL certificates, and get a risk score with actionable recommendations.</p>
+        </div>
+        <div class="hero-action">
+          <form id="scan-form" class="scan-form">
+            <label for="site-url">Enter website URL</label>
+            <input id="site-url" name="url" type="text" placeholder="https://example.com" required autocomplete="off" />
+            <button type="submit">Run Security Scan</button>
+          </form>
+          <div class="quick-links">
+            <a href="/history">View history</a>
+            <span>•</span>
+            <a href="#results">Scan results</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="results" class="results-panel">
+        <div id="loader" class="spinner hidden"></div>
+        <div id="scan-output" class="grid-layout"></div>
+      </section>
+    </main>
+
+    <div id="toast-container"></div>
+    <script src="/js/scanner.js"></script>
+  </body>
+</html>
